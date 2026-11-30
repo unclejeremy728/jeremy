@@ -1,4 +1,4 @@
-const CACHE_NAME = "social-hotspot-20261129";
+const CACHE_NAME = "social-hotspot-20261130";
 const APP_ASSETS = [
   "./",
   "./index.html",
